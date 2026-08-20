@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="stylesheet" href="stylesheet.css" />
+    <title>History Flashcards - CramCraft</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Specific styles for history_directory.html */
+        body.history-backdrop {
+            background-image: url('images/ushistory.jpg');
+            /* Assuming ushistory.jpg is in an 'images' folder */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #333;
+        }
+
+        .content-wrapper.history-directory-content {
+            background-color: rgba(255, 255, 255, 0.9);
+            /* Slightly transparent white background for readability */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .history-category-section {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .history-category-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .history-category-section h2 {
+            font-size: 2em;
+            color: #8B4513;
+            /* A historical/earthy brown color */
+            margin-bottom: 20px;
+            border-bottom: 2px solid #A0522D;
+            /* A darker brown for the border */
+            padding-bottom: 10px;
+        }
+
+        .history-sets-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        /* The link itself becomes the card */
+        .history-set-card {
+            background-color: #f8f8f8;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px 25px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-decoration: none;
+            /* Remove underline */
+            color: inherit;
+            /* Inherit text color */
+        }
+
+        .history-set-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        .history-set-card h3 {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .history-set-card p {
+            font-size: 1em;
+            color: #666;
+            margin-bottom: 0;
+        }
+
+        /* Ensure all links inside history-set-card do not have underlines */
+        .history-set-card a {
+            text-decoration: none !important;
+            color: inherit !important;
+        }
+
+        /* Global link style override (make sure this is specific enough or in your main stylesheet.css) */
+        a,
+        a:visited,
+        a:active {
+            text-decoration: none !important;
+            color: inherit;
+        }
+    </style>
+</head>
+
+<body class="history-backdrop">
+    <nav class="top-nav">
+        <div class="top-nav-inner">
+            <div class="nav-logo"><a href="index.html">CramCraft</a></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="create.html">Create</a></li>
+                <li><a href="user_dashboard.html">Dashboard</a></li>
+                <li><a href="search_page.html">Search</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="auth-buttons"></div>
+        </div>
+    </nav>
+
+    <div class="content-wrapper history-directory-content">
+        <h1>History Flashcard Directory</h1>
+        <p>Explore flashcard sets categorized under History.</p>
+
+        <div class="history-category-section">
+            <h2>US History</h2>
+            <div class="history-sets-grid">
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=1dd5f096-6da5-4d0a-acf3-b410adcd6a40"
+                    class="history-set-card">
+                    <h3>US History: Chapter 1 (1492-1775)</h3>
+                    <p>Colonial America and foundation.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=2ac17a79-6b39-44c5-9f6d-a92b107d48eb"
+                    class="history-set-card">
+                    <h3>US History: Chapter 2 (1776-1800)</h3>
+                    <p>Revolutionary War and early republic.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=49897880-be3c-4f95-b663-a91af6de2b22"
+                    class="history-set-card">
+                    <h3>US History: Chapter 3 (1800-1860)</h3>
+                    <p>Early 19th century and westward expansion.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=4b4ff75e-dc6a-43d3-a756-6763c6a69b5f"
+                    class="history-set-card">
+                    <h3>US History: Chapter 4 (1860-1865)</h3>
+                    <p>The Civil War and its aftermath.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=53eedead-b797-4322-82fb-8838ed2c1097"
+                    class="history-set-card">
+                    <h3>US History: Chapter 5 (1865-1900)</h3>
+                    <p>Reconstruction and industrialization.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=1a75d79d-e939-4a42-982f-ed06a9742b23"
+                    class="history-set-card">
+                    <h3>US History: Chapter 6 (1900-1919)</h3>
+                    <p>Progressive Era and World War I.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=42c45a90-1ffd-4959-9ea9-1df9a5d5afe9"
+                    class="history-set-card">
+                    <h3>US History: Chapter 7 (1920-1945)</h3>
+                    <p>The Roaring Twenties, Great Depression, and WWII.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=072a20fd-f394-41fc-af43-f90d5b7ea2c9"
+                    class="history-set-card">
+                    <h3>US History: Chapter 8 (1945-1991)</h3>
+                    <p>Post-WWII America and Cold War era.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=072a20fd-f394-41fc-af43-f90d5b7ea2c9"
+                    class="history-set-card">
+                    <h3>US History: Chapter 9 (1991-2008)</h3>
+                    <p>Recent US history and global changes.</p>
+                </a>
+                <a href="hhttps://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=3bbd400e-3020-4067-a2ec-2a80738d56b4"
+                    class="history-set-card">
+                    <h3>US History: Chapter 10 (2008-Today)</h3>
+                    <p>Contemporary US history.</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="history-category-section">
+            <h2>Economics</h2>
+            <div class="history-sets-grid">
+            <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=55f11902-7ff4-465b-9002-9af6a3bee20c"
+                class="history-set-card">
+                <h3>Economics: Chapter 1</h3>
+                <p>Macroeconomic policies.</p>
+            </a>
+            <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=3d4971f2-91f7-4b20-a18f-a859d7a7d3b5"
+                class="history-set-card">
+                <h3>Economics: Chapter 2</h3>
+                <p>Aggregate demand and supply.</p>
+            </a>
+            <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=d6203f6f-6605-4406-ad39-67ce40487032"
+                class="history-set-card">
+                <h3>Economics: Chapter 3</h3>
+                <p>Market equilibrium and efficiency.</p>
+            </a>
+            <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=7e0b6dc4-2a85-4f22-bd1e-a113288826f7"
+                class="history-set-card">
+                <h3>Economics: Chapter 4</h3>
+                <p>Supply, demand, and elasticity.</p>
+            </a>
+            <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=6d0337d5-72f2-4b06-999b-c97c51576f21"
+                class="history-set-card">
+                <h3>Economics: Chapter 5</h3>
+                <p>Introduction to economic principles.</p>
+            </a>
+            </div>
+        </div>
+
+        <div class="history-category-section">
+            <h2>Government & Civics</h2>
+            <div class="history-sets-grid">
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=be07fef4-ac0f-4684-9131-eb586f4e488f"
+                    class="history-set-card">
+                    <h3>Government</h3>
+                    <p>Foundations of American government.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=f9660cdf-1187-457d-b30f-1cc9d3c41230"
+                    class="history-set-card">
+                    <h3>Presidents</h3>
+                    <p>Key facts about U.S. Presidents.</p>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <script type="module">
+        import { supabase } from './supabaseConfig.js';
+
+        // Function to update Auth buttons in top nav based on session
+        async function updateAuthUI() {
+            const { data: { session } = {} } = await supabase.auth.getSession();
+            const authButtonsDiv = document.querySelector('.auth-buttons');
+
+            if (session && session.user) {
+                const { data: profile, error: profileError } = await supabase
+                    .from('profiles')
+                    .select('username')
+                    .eq('user_id', session.user.id)
+                    .single();
+
+                const username = (profile && !profileError) ? profile.username : session.user.email;
+                authButtonsDiv.innerHTML = `
+                    <div class="user-status">
+                        <span>Welcome, ${username}!</span>
+                        <a href="#" id="logout-btn" class="logout-button btn">Logout</a>
+                    </div>`;
+
+                document.getElementById('logout-btn').addEventListener('click', async (e) => {
+                    e.preventDefault();
+                    await supabase.auth.signOut();
+                    window.location.href = 'login.html';
+                });
+            } else {
+                authButtonsDiv.innerHTML = `
+                    <a href="login.html" class="btn signup">Login</a>
+                    <a href="signup.html" class="btn signup">Signup</a>`;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', updateAuthUI);
+    </script>
+</body>
+
+</html>

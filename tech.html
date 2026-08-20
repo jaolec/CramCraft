@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="stylesheet" href="stylesheet.css" />
+    <title>Technology Flashcards - CramCraft</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body.technology-backdrop {
+            background-image: url('images/tech.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #333;
+        }
+
+        .content-wrapper.tech-directory-content {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .tech-category-section {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .tech-category-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .tech-category-section h2 {
+            font-size: 2em;
+            color: #0056b3;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 10px;
+        }
+
+        .tech-sets-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .tech-set-card {
+            background-color: #f8f8f8;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px 25px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-decoration: none;
+            /* Remove underline */
+            color: inherit;
+            /* Inherit text color */
+        }
+
+        .tech-set-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        .tech-set-card h3 {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .tech-set-card p {
+            font-size: 1em;
+            color: #666;
+            margin-bottom: 0;
+        }
+
+        .tech-set-card .view-button {
+            display: none;
+        }
+
+        /* Remove purple underline from all links */
+        a, a:visited, a:active {
+            text-decoration: none !important;
+            color: inherit;
+        }
+    </style>
+</head>
+
+<body class="technology-backdrop">
+    <nav class="top-nav">
+        <div class="top-nav-inner">
+            <div class="nav-logo"><a href="index.html">CramCraft</a></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="create.html">Create</a></li>
+                <li><a href="user_dashboard.html">Dashboard</a></li>
+                <li><a href="search_page.html">Search</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="auth-buttons"></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="content-wrapper tech-directory-content">
+        <h1>Technology Flashcard Directory</h1>
+        <p>Explore flashcard sets categorized under Technology.</p>
+
+        <div class="tech-category-section">
+            <h2>IT Fundamentals</h2>
+            <div class="tech-sets-grid">
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=ab657bca-2425-4fdf-9c95-8a881675a04b"
+                    class="tech-set-card">
+                    <h3>IT Fundamentals</h3>
+                    <p>Core concepts for IT basics.</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="tech-category-section">
+            <h2>Computer Networking</h2>
+            <div class="tech-sets-grid">
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=a2f38b3d-5a91-4d30-bc4f-46b8a12b3c1f"
+                    class="tech-set-card">
+                    <h3>Computer Networking: Chapter 2</h3>
+                    <p>In-depth look at networking topics.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=6e8f0aba-e633-4e0c-af6f-f21c0c5196d6"
+                    class="tech-set-card">
+                    <h3>Computer Networking: Chapter 1</h3>
+                    <p>Foundations of computer networks.</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="tech-category-section">
+            <h2>Managing IT Integration</h2>
+            <div class="tech-sets-grid">
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=bc8de2ee-76fb-44ea-bf6c-7faa7d4a9ab0"
+                    class="tech-set-card">
+                    <h3>Managing IT Integration: Chapter 3</h3>
+                    <p>Advanced integration strategies.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=fefb6a7a-8bd0-4668-b1be-273d5e9b9b1b"
+                    class="tech-set-card">
+                    <h3>Managing IT Integration: Chapter 2</h3>
+                    <p>Implementing integration projects.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=37a2f508-6f9f-426c-8d7e-b29d48c94c11"
+                    class="tech-set-card">
+                    <h3>Managing IT Integration: Chapter 1</h3>
+                    <p>Introduction to IT integration.</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="tech-category-section">
+            <h2>Operating Systems</h2>
+            <div class="tech-sets-grid">
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=84a71e78-ba26-40a7-aaea-3b43f81eaea4"
+                    class="tech-set-card">
+                    <h3>Operating Systems: Chapter 8</h3>
+                    <p>Advanced OS concepts.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=94fab986-f4c2-4f18-8f68-21faecfcc582"
+                    class="tech-set-card">
+                    <h3>Operating Systems: Chapter 7</h3>
+                    <p>OS management and security.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=d5c0b955-dae9-4e5c-a51f-88b7bb8d4f2c"
+                    class="tech-set-card">
+                    <h3>Operating Systems: Chapter 6</h3>
+                    <p>Process synchronization and deadlocks.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=01a49317-c956-4465-8082-5fb0a61cbdf4"
+                    class="tech-set-card">
+                    <h3>Operating Systems: Chapter 5</h3>
+                    <p>CPU scheduling principles.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=4d943bac-064b-46cb-85a1-980272c0ee99"
+                    class="tech-set-card">
+                    <h3>Operating Systems: Chapter 4</h3>
+                    <p>Threads and concurrency.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=bc8de2ee-76fb-44ea-bf6c-7faa7d4a9ab0"
+                    class="tech-set-card">
+                    <h3>Operating Systems: Chapter 3</h3>
+                    <p>Processes and process management.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=e0fd6ed4-f1e7-4500-bef5-5e1b01420159"
+                    class="tech-set-card">
+                    <h3>Operating Systems: Chapter 2</h3>
+                    <p>System structures and components.</p>
+                </a>
+                <a href="https://alparmelee.github.io/CramCraft/flashcard_set.html?set_id=6d0c1ec9-f243-49e4-a300-a3efd2c73577"
+                    class="tech-set-card">
+                    <h3>Operating Systems: Chapter 1</h3>
+                    <p>Introduction to operating systems.</p>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <script type="module">
+        import { supabase } from './supabaseConfig.js';
+
+        // Function to update Auth buttons in top nav based on session
+        async function updateAuthUI() {
+            const { data: { session } = {} } = await supabase.auth.getSession();
+            const authButtonsDiv = document.querySelector('.auth-buttons');
+
+            if (session && session.user) {
+                const { data: profile, error: profileError } = await supabase
+                    .from('profiles')
+                    .select('username')
+                    .eq('user_id', session.user.id)
+                    .single();
+
+                const username = (profile && !profileError) ? profile.username : session.user.email;
+                authButtonsDiv.innerHTML = `
+                    <div class="user-status">
+                        <span>Welcome, ${username}!</span>
+                        <a href="#" id="logout-btn" class="logout-button btn">Logout</a>
+                    </div>`;
+
+                document.getElementById('logout-btn').addEventListener('click', async (e) => {
+                    e.preventDefault();
+                    await supabase.auth.signOut();
+                    window.location.href = 'login.html';
+                });
+            } else {
+                authButtonsDiv.innerHTML = `
+                    <a href="login.html" class="btn signup">Login</a>
+                    <a href="signup.html" class="btn signup">Signup</a>`;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', updateAuthUI);
+    </script>
+</body>
+
+</html>
